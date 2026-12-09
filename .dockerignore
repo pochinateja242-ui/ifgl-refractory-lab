@@ -1,0 +1,12 @@
+.git
+.openai
+runtime
+.env
+*.zip
+*.png
+*-preview.*
+node_modules
+
+.env.*
+!sqlserver/.env.sqlserver.example
+*.bak

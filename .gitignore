@@ -1,0 +1,8 @@
+runtime/
+node_modules/
+.env
+.env.*
+!.env.example
+!sqlserver/.env.sqlserver.example
+*.secret.json
+*.bak
